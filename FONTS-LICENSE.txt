@@ -1,3 +1,0 @@
-Mushaf page fonts (fonts/p1.woff2 ... p604.woff2) and sura_names.woff2:
-(c) King Fahd Glorious Quran Printing Complex (KFGQPC), Al-Madinah Al-Munawwarah. Used unmodified.
-Distributed via Quran.com / Quran Foundation (https://verses.quran.foundation/fonts/quran/). Page line layout data from the Quran.com public API (https://api.quran.com).
